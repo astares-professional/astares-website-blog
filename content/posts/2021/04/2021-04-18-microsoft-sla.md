@@ -21,7 +21,7 @@ Your business is relying on **cloud services from Microsoft** like
 
 and other to name just a few.
 
-For regulatory reasons you have to stand an audit and provde compliance, service performance, or other contractual obligations. Then check the **SLA site** from Microsoft providing you the necessary documents for the Microsoft services:
+For regulatory reasons you have to stand an audit and provide compliance, service performance, or other contractual obligations. Then check the **SLA site** from Microsoft providing you the necessary documents for the Microsoft services:
 
 https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services
 
