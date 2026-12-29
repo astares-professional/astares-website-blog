@@ -11,7 +11,6 @@ slug: "microsoft-compilers"
 
 # Typos in VB
 
-
 Coded some stuff in VB today. While programming I had to convert some values from the model into a string representation for the UI. A little bit similar to a #displayString method in Smalltalk. So I wrote this little helper procedure:
 
 ```VB
