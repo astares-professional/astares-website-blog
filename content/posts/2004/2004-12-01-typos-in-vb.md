@@ -1,5 +1,5 @@
 ---
-title: "Microsoft SLA"
+title: "Typos in VB"
 date: 2004-12-01T09:00:00-07:00
 lastmod: 2004-12-01T09:00:00-07:00
 draft: false
