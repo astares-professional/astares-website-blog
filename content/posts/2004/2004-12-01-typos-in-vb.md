@@ -6,7 +6,7 @@ draft: false
 categories: ["Development"]
 tags: ["VB6", "Microsoft"]
 description: "Typos can be confusing when the VB6 compiler still compiles"
-slug: "microsoft-compilers"
+slug: "typos-in-vb"
 ---
 
 # Typos in VB
